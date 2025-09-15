@@ -1,11 +1,13 @@
-const Rating = () => {
-  return <div>Rate Your Experience</div>
-};
+import { Rating } from "./components/Rating";
 
 
 // sfc + enter
 const App = () => {
-  return <Rating />
+  return  (
+    <div>
+      <Rating />
+    </div>
+  )
 }
  
 export default App;
